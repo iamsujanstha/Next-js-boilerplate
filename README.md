@@ -2,8 +2,6 @@
 
 A production-ready Next.js boilerplate with modern tooling, comprehensive testing, and enterprise-grade features.
 
-> 💫 **Built with love by [Yeasin](https://github.com/yeasin2002)** 
-
 ## ✨ Features
 
 ### 🏗️ **Core Framework**
@@ -69,7 +67,7 @@ A production-ready Next.js boilerplate with modern tooling, comprehensive testin
 
 ```bash
 # Clone the repository
-git clone https://github.com/yeasin2002/nextjs-starter-template.git
+git clone https://github.com/iamsujanstha/Next-js-boilerplate.git
 cd nextjs-starter-template
 
 # Install dependencies
@@ -229,7 +227,3 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - [shadcn/ui](https://ui.shadcn.com/) - Beautiful UI components
 - [Drizzle ORM](https://orm.drizzle.team/) - TypeScript ORM
 - [Clerk](https://clerk.com/) - Authentication platform
-
----
-
-⭐ **Star this repository if it helped you!**
